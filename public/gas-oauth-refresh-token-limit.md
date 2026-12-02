@@ -7,11 +7,13 @@ tags:
   - GoogleCloud
   - GoogleWorkspace
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-02T22:35:19+09:00'
+id: b2f14c2b869c23ca6749
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 Google Apps Script（GAS）は、ふつうに作ると Google Cloud（GCP）のプロジェクトを意識しません。GAS が裏で自動のプロジェクト（デフォルトのプロジェクト）を作って使うからです。
