@@ -1,12 +1,12 @@
 ---
-title: MathCAT への PR 124 本で CodeRabbit の指摘 87 件を数えたら、自分が変えた行への指摘は 33 件だった
+title: Claude Code が書いた PR の見落としを、無料の CodeRabbit で補う
 tags:
   - CodeRabbit
   - ClaudeCode
   - コードレビュー
   - アクセシビリティ
   - OSS
-private: true
+private: false
 updated_at: '2026-12-21T08:07:27+09:00'
 id: 45e0216016c65aa412fa
 organization_url_name: null
